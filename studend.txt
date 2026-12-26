@@ -1,0 +1,4 @@
+Student Management System 
+name jenny
+usn 45
+dept cse
